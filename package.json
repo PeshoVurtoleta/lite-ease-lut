@@ -1,0 +1,58 @@
+{
+  "name": "@zakkster/lite-ease-lut",
+  "version": "1.0.0",
+  "description": "High-performance, zero-GC lookup table generator for easing functions. Eliminates Math.sin and Math.pow overhead in hot paths.",
+  "type": "module",
+  "main": "EaseLut.js",
+  "module": "EaseLut.js",
+  "types": "EaseLut.d.ts",
+  "exports": {
+    ".": {
+      "types": "EaseLut.d.ts",
+      "import": "EaseLut.js",
+      "default": "EaseLut.js"
+    }
+  },
+  "files": [
+    "EaseLut.js",
+    "EaseLut.d.ts",
+    "README.md",
+    "llms.txt",
+    "LICENSE.txt"
+  ],
+  "scripts": {
+    "test": "vitest run"
+  },
+  "keywords": [
+    "easing",
+    "lut",
+    "lookup-table",
+    "zero-gc",
+    "performance",
+    "animation",
+    "tween",
+    "interpolation",
+    "math",
+    "float32array",
+    "optimization",
+    "game-dev"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "vitest": "^4.0.18"
+  },
+  "license": "MIT",
+  "author": "Zahary Shinikchiev <shinikchiev@yahoo.com>",
+  "homepage": "https://github.com/PeshoVurtoleta/lite-ease-lut#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PeshoVurtoleta/lite-ease-lut.git"
+  },
+  "bugs": {
+    "url": "https://github.com/PeshoVurtoleta/lite-ease-lut/issues",
+    "email": "shinikchiev@yahoo.com"
+  },
+  "sideEffects": false
+}
